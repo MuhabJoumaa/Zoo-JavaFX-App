@@ -1,0 +1,19 @@
+.rounded-btn, .HBox, .VBox, .label, .custom-btn {
+    -fx-background-radius: 20px;
+    -fx-border-color: green;
+    -fx-border-radius: 20px;
+    -fx-border-width: 2px;
+}
+
+.label {
+    -fx-padding: 5px;
+}
+
+.HBox, .VBox {
+    -fx-padding: 10px;
+}
+
+.custom-btn {
+    -fx-min-width: 60px;
+    -fx-min-height: 60px;
+}

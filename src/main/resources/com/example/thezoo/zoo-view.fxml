@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/16"
+            fx:controller="com.example.thezoo.ZooController">
+    <bottom>
+        <HBox spacing="10" alignment="CENTER" styleClass="HBox">
+            <TextField fx:id="cellName" promptText="Введите название клетки"/>
+            <Button fx:id="addCellBtn" text="Добавить клетки" styleClass="rounded-btn" onAction="#addCell"/>
+            <Button fx:id="removeCellBtn" text="Удалить клетки" styleClass="rounded-btn" onAction="#removeCell"/>
+        </HBox>
+    </bottom>
+    <top>
+        <VBox spacing="10" alignment="CENTER" styleClass="VBox">
+            <TextArea fx:id="textArea"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Название:" styleClass="label"/>
+                <TextField fx:id="selectedCellName" promptText="Введите название клетки"/>
+                <Region prefWidth="5"/>
+                <Label text="Количество животных:" styleClass="label"/>
+                <TextField fx:id="numberOfAnimals" editable="false"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Имя животного:" styleClass="label"/>
+                <TextField fx:id="animalName" promptText="Введите имя животного"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Тип животного:" styleClass="label"/>
+                <TextField fx:id="animalType" promptText="Введите тип животного"/>
+                <HBox alignment="TOP_CENTER">
+                    <Button fx:id="addAnimalBtn" text="Добавить" styleClass="custom-btn" onAction="#addAnimal"/>
+                    <Region prefWidth="10"/>
+                    <Button fx:id="removeAnimalBtn" text="Удалить" styleClass="custom-btn" onAction="#removeAnimal"/>
+                </HBox>
+            </HBox>
+        </VBox>
+    </top>
+</BorderPane>
